@@ -1,11 +1,23 @@
-# 📌 Projeto: Grafos e Menor Caminho
+# 📌 Projeto: Grafos e Algoritmos de Menor Caminho
 
 ## 📖 Sobre
-Projeto acadêmico focado em algoritmos de menor caminho em grafos.
+Projeto acadêmico desenvolvido para a disciplina de Integração e Entrega Contínua, do curso de Desenvolvimento de Software Multiplataforma da FATEC Itapira.
+
+O projeto tem como foco o estudo de algoritmos de menor caminho em grafos, aplicados à resolução de labirintos em jogos.
+
+---
+
+## 🎯 Objetivo
+Investigar algoritmos de pathfinding e desenvolver uma implementação prática utilizando o algoritmo de Dijkstra em um labirinto com obstáculos.
+
+---
 
 ## 📚 Documentação
 
 - [Revisão Sistemática da Literatura](./Revisao-Sistematica-da-Literatura)
 
+---
+
 ## 🚧 Status
-Em andamento – etapa de revisão sistemática
+🔄 Em andamento  
+📍 Etapa atual: Revisão Sistemática da Literatura
