@@ -20,4 +20,4 @@ Investigar algoritmos de pathfinding e desenvolver uma implementação prática 
 
 ## 🚧 Status
 🔄 Em andamento  
-📍 Etapa atual: Revisão Sistemática da Literatura
+📍 Etapa atual: Planejamento da implementação
