@@ -188,6 +188,67 @@ Foram mantidos na síntese principal os trabalhos com nota igual ou superior a 4
 | 9 | Brasil et al., 2021 | Dijkstra vs A* | Robótica | Dijkstra teve bom desempenho |
 | 10 | Anwar & Thamrin, 2024 | A* vs HPA* | Jogo 3D | A* gerou caminhos menores |
 
+
+# 📝 Resumo dos Artigos Selecionados
+
+## 1. Chan et al., 2024
+
+O estudo analisa a aplicação do algoritmo A* em labirintos retangulares, investigando como diferentes heurísticas influenciam o desempenho do algoritmo no processo de pathfinding. Os autores realizaram diversos testes utilizando heurísticas como Manhattan e Euclidiana, avaliando métricas relacionadas ao tempo de execução, quantidade de nós explorados e eficiência do caminho encontrado. Os experimentos foram executados repetidas vezes para garantir maior consistência nos resultados. A pesquisa demonstrou que a heurística Manhattan apresentou melhor desempenho nos cenários analisados, principalmente devido à estrutura do labirinto utilizado. O artigo destaca a importância da escolha adequada da heurística em algoritmos de menor caminho aplicados a ambientes discretos.
+
+---
+
+## 2. Husain et al., 2022
+
+O artigo propõe um sistema de busca e resgate em ambientes semelhantes a labirintos utilizando algoritmos inspirados em colônia de formigas juntamente com o algoritmo de Dijkstra. O objetivo da pesquisa é melhorar a exploração e a navegação em cenários complexos, simulando situações de resgate em ambientes desconhecidos. Durante os testes, os autores utilizaram diferentes estratégias para exploração do ambiente e posterior cálculo das melhores rotas. O algoritmo de Dijkstra foi utilizado principalmente na etapa de navegação eficiente entre pontos do mapa. Os resultados mostraram que a combinação dos algoritmos permitiu melhorar o desempenho da exploração e reduzir o custo das rotas encontradas, evidenciando aplicações práticas de grafos em problemas reais.
+
+---
+
+## 3. Cui, 2024
+
+A pesquisa investiga o uso do algoritmo A* em cenários de desastre representados por labirintos complexos. O estudo propõe uma abordagem baseada em otimização de custos, considerando fatores como risco, dificuldade do terreno e distância percorrida. Os experimentos foram realizados em grids do tipo 20x20 contendo diferentes obstáculos e áreas de risco. O autor analisou métricas relacionadas à eficiência do caminho, custo acumulado e desempenho geral do algoritmo. Os resultados mostraram que a adição de custos ao cálculo das rotas permitiu encontrar caminhos mais seguros e eficientes. O artigo demonstra como algoritmos de menor caminho podem ser adaptados para cenários mais realistas e complexos.
+
+---
+
+## 4. Chong & Yun, 2025
+
+O artigo apresenta uma comparação detalhada entre os algoritmos A* e IDA* em labirintos com diferentes níveis de complexidade. Os autores utilizaram múltiplas heurísticas, incluindo Manhattan, Euclidiana, Chebyshev e Octile, para avaliar o comportamento dos algoritmos em diferentes estruturas de mapa. Os testes analisaram tempo de execução, quantidade de memória utilizada e eficiência do caminho encontrado. Os resultados mostraram que o desempenho dos algoritmos depende diretamente do tipo de labirinto analisado. Em cenários mais simples, o IDA* apresentou desempenho competitivo, enquanto em ambientes mais complexos o A* demonstrou maior eficiência. O estudo reforça a importância das heurísticas em problemas de pathfinding.
+
+---
+
+## 5. Kherrour et al., 2025
+
+O estudo apresenta uma análise de múltiplos algoritmos de pathfinding aplicados em grids e cenários MAPF (Multi-Agent Path Finding). O objetivo da pesquisa é compreender como diferentes algoritmos se comportam em ambientes variados e como características do mapa influenciam o desempenho da navegação. Os autores analisaram fatores como tamanho do grid, quantidade de obstáculos, densidade do ambiente e tempo de execução. Além disso, o estudo também propõe técnicas de aprendizado para selecionar automaticamente algoritmos mais adequados dependendo do cenário. Os resultados mostraram que não existe um único algoritmo ideal para todos os ambientes, sendo necessário considerar as características do mapa durante a escolha da abordagem.
+
+---
+
+## 6. Soustek et al., 2022
+
+O artigo realiza uma comparação entre diversos algoritmos avançados de planejamento de caminho em grids bidimensionais. O algoritmo de Dijkstra foi utilizado como baseline para avaliar o desempenho de abordagens mais modernas e otimizadas. Os autores realizaram testes em diferentes tipos de grids utilizando métricas relacionadas à velocidade, tempo de execução e quantidade de nós explorados. O estudo demonstrou que algoritmos mais recentes conseguem acelerar significativamente o processo de busca em comparação ao Dijkstra tradicional, especialmente em mapas maiores. Mesmo assim, o Dijkstra permaneceu relevante devido à sua simplicidade, previsibilidade e confiabilidade.
+
+---
+
+## 7. Rachmawati & Gustin, 2020
+
+O trabalho compara diretamente os algoritmos de Dijkstra e A* em problemas de menor caminho aplicados a mapas e sistemas de navegação. Os autores avaliaram desempenho, tempo de execução e qualidade das rotas encontradas em cenários de diferentes tamanhos. O estudo mostrou que o algoritmo A* tende a apresentar melhor desempenho em mapas maiores devido ao uso de heurísticas que direcionam a busca para o objetivo. Em contrapartida, o Dijkstra apresentou comportamento mais estável e simples de implementar. A pesquisa destaca que ambos os algoritmos possuem vantagens dependendo da complexidade do ambiente analisado.
+
+---
+
+## 8. Ait Ben Mouh et al., 2023
+
+O estudo propõe uma abordagem híbrida entre os algoritmos Dijkstra e A* para planejamento de trajetória. A proposta busca combinar a confiabilidade do Dijkstra com a eficiência proporcionada pelas heurísticas utilizadas no A*. Os experimentos foram realizados em grafos de diferentes tamanhos e complexidades, analisando métricas relacionadas ao tempo de processamento, eficiência da rota e consumo computacional. Os resultados indicaram que a abordagem híbrida conseguiu reduzir o tempo de execução em diversos cenários quando comparada ao uso isolado dos algoritmos. O artigo demonstra como técnicas híbridas podem melhorar problemas de pathfinding em ambientes complexos.
+
+---
+
+## 9. Brasil et al., 2021
+
+O artigo aplica os algoritmos Dijkstra e A* no planejamento de trajetória de um robô móvel TurtleBot 3 utilizando o ambiente ROS (Robot Operating System). Os autores realizaram testes em ambientes simulados e cenários reais, avaliando a navegação autônoma do robô em diferentes tipos de mapas. Foram analisados fatores como tempo de cálculo da rota, distância percorrida e eficiência da navegação. Os resultados mostraram diferenças de desempenho dependendo da estrutura do ambiente e do tipo de algoritmo utilizado. O estudo evidencia aplicações práticas de algoritmos de menor caminho em robótica e navegação autônoma.
+
+---
+
+## 10. Anwar & Thamrin, 2024
+
+O estudo compara o algoritmo A* tradicional com o algoritmo HPA* (Hierarchical Pathfinding A*) em um jogo 3D do tipo maze runner. Os autores avaliaram métricas como tempo de execução, quantidade de nós explorados e eficiência do caminho encontrado. O objetivo da pesquisa foi analisar como diferentes técnicas de pathfinding se comportam em ambientes tridimensionais mais complexos. Os resultados mostraram que o A* tradicional encontrou caminhos menores e mais precisos, enquanto o HPA* apresentou vantagens relacionadas à escalabilidade e desempenho em mapas maiores. O artigo demonstra a importância da otimização de algoritmos em aplicações de jogos digitais.
+
 ---
 
 # ⭐ Avaliação de Qualidade
