@@ -298,6 +298,21 @@ Além disso, observou-se que poucos trabalhos realizam comparações padronizada
 Essa lacuna reforça a relevância da implementação proposta pelo projeto.
 
 ---
+# ⚖️ Dijkstra vs A* e Relação com o Projeto
+
+Os algoritmos de Dijkstra e A* são amplamente utilizados em problemas de menor caminho e pathfinding. Ambos possuem o objetivo de encontrar a melhor rota entre dois pontos, porém apresentam diferenças importantes em relação ao funcionamento e desempenho.
+
+O algoritmo de Dijkstra realiza uma busca completa no grafo, explorando os caminhos possíveis até garantir qual é a menor rota disponível. Sua principal vantagem é a confiabilidade, já que sempre encontra o menor caminho em grafos com pesos positivos. Entretanto, como o algoritmo analisa uma grande quantidade de nós, seu desempenho pode se tornar mais lento em mapas maiores ou mais complexos.
+
+Já o algoritmo A* utiliza uma heurística para direcionar a busca até o objetivo. Isso faz com que ele explore menos caminhos desnecessários, reduzindo o tempo de execução em muitos cenários. A eficiência do A* depende diretamente da heurística utilizada, sendo a distância Manhattan uma das mais comuns em ambientes de grade e labirintos.
+
+Na Revisão Sistemática da Literatura realizada pelo grupo, foi possível observar que o algoritmo A* aparece com maior frequência em aplicações de pathfinding, principalmente em jogos digitais, robótica e navegação em grids. Os estudos analisados também demonstraram que o Dijkstra continua sendo utilizado como base de comparação devido à sua simplicidade e confiabilidade.
+
+A relação desses algoritmos com o projeto é direta, pois a proposta futura consiste no desenvolvimento de uma aplicação prática de pathfinding em labirintos utilizando grafos. Nesse cenário, o Dijkstra poderá ser utilizado para demonstrar o funcionamento clássico de busca por menor caminho, enquanto o A* permitirá comparar ganhos de desempenho utilizando heurísticas.
+
+Além disso, a comparação entre os dois algoritmos ajudará a analisar fatores como tempo de execução, quantidade de nós explorados e eficiência das rotas encontradas. Dessa forma, o projeto busca não apenas implementar os algoritmos, mas também compreender como diferentes estratégias de busca se comportam em ambientes discretos e labirínticos.
+
+---
 
 # 📚 Referências
 
