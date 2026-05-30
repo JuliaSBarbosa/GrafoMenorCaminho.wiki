@@ -5,13 +5,7 @@
 </code></pre><hr><h2>Caso 3 — A* com Célula Lenta</h2><h3>O que foi testado?</h3><p>Confirmar que o algoritmo A* encontra o mesmo menor custo mesmo utilizando heurística.</p><h3>Resultado esperado</h3><pre><code class="language-text">Menor custo total = 4
 </code></pre><hr><h2>Caso 4 — Caminho Inexistente</h2><h3>O que foi testado?</h3><p>Validar um cenário em que o ponto inicial está completamente bloqueado por obstáculos.</p><h3>Resultado esperado</h3><pre><code class="language-text">Nenhum caminho encontrado
 </code></pre><hr><h1>⚙️ Integração com GitHub Actions</h1><p>Além dos testes automatizados, o projeto possui integração contínua utilizando <strong>GitHub Actions</strong>.</p><p>O workflow está localizado em:</p><pre><code class="language-text">.github/workflows/ci.yml
-</code></pre><p>A Action é executada automaticamente sempre que ocorre um:</p><ul><li><p>Push na branch <code inline="">main</code>;</p></li><li><p>Pull Request para a branch <code inline="">main</code>.</p></li></ul><hr><h2>🔄 Etapas Executadas</h2>
-Etapa | Comando | Objetivo
--- | -- | --
-Validação de Sintaxe | node --check | Verificar erros de sintaxe nos arquivos JavaScript
-Execução dos Testes | node tests/pathfinding.test.js | Executar os testes automatizados
-
-<p>Dessa forma, toda alteração enviada ao repositório é validada automaticamente antes de ser considerada confiável.</p><hr><h1>🧪 Validação da Pipeline</h1><p>Para comprovar que a integração contínua estava funcionando corretamente, foi realizado um teste controlado.</p><p>O valor do custo da célula lenta foi alterado temporariamente de:</p><pre><code class="language-javascript">5
+</code></pre><p>A Action é executada automaticamente sempre que ocorre um:</p><ul><li><p>Push na branch <code inline="">main</code>;</p></li><li><p>Pull Request para a branch <code inline="">main</code>.</p></li></ul><hr><h1>🧪 Validação da Pipeline</h1><p>Para comprovar que a integração contínua estava funcionando corretamente, foi realizado um teste controlado.</p><p>O valor do custo da célula lenta foi alterado temporariamente de:</p><pre><code class="language-javascript">5
 </code></pre><p>para</p><pre><code class="language-javascript">1
 </code></pre><p>Essa modificação alterou o comportamento esperado dos algoritmos, causando falha nos testes automatizados.</p><p>Após a confirmação da falha, o valor correto foi restaurado:</p><pre><code class="language-javascript">5
 </code></pre><p>Com isso, os testes voltaram a ser aprovados.</p><hr><h2>✔️ Evidências Obtidas</h2><p>O experimento demonstrou que:</p><ul><li><p>A GitHub Action foi executada corretamente;</p></li><li><p>A alteração proposital foi detectada pelos testes;</p></li><li><p>A falha foi registrada no histórico do repositório;</p></li><li><p>O problema foi corrigido e validado posteriormente.</p></li></ul><hr><h1>🔄 Fluxo de Validação</h1><pre><code class="language-text">Alteração no código
