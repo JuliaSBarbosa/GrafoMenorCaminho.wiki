@@ -16,6 +16,7 @@ Investigar algoritmos de pathfinding e desenvolver uma implementação prática 
 
 - [Revisão Sistemática da Literatura](./Revisao-Sistematica-da-Literatura)
 - [Requisitos Funcionais do Sistema](./Requisitos-Funcionais)
+- [Testes Manuais](./Testes-Manuais)
 - [Testes Automatizados](./Testes-Automatizados)
 ---
 
