@@ -217,22 +217,22 @@
 
 ---
 
-# 🔗 Relação com Issues
+## 🔗 Relação com Issues
 
 | Caso de Teste | Funcionalidade | Issue |
-|---------|---------|---------|
-| CT-001 | Carregamento da aplicação | # |
-| CT-002 | Geração de labirinto | # |
-| CT-003 | Seleção de início | # |
-| CT-004 | Seleção de objetivo | # |
-| CT-005 | Criação de obstáculos | # |
-| CT-006 | Células lentas | # |
-| CT-007 | Algoritmo Dijkstra | # |
-| CT-008 | Algoritmo A* | # |
-| CT-009 | Caminho inexistente | # |
-| CT-010 | Validação sem início/fim | # |
-| CT-011 | Limpeza do caminho | # |
-| CT-012 | Reset da seleção | # |
+|---|---|---|
+| CT-001 | Carregamento da aplicação | [#1 - RF01: Modelar grade do labirinto (grafo implícito)](../../issues/1) |
+| CT-002 | Geração de labirinto | [#2 - RF02: Gerador de labirinto aleatório](../../issues/2) |
+| CT-003 | Seleção de início | [#4 - RF04: Seleção de início e objetivo na grade](../../issues/4) |
+| CT-004 | Seleção de objetivo | [#4 - RF04: Seleção de início e objetivo na grade](../../issues/4) |
+| CT-005 | Criação de obstáculos | [#3 - RF03: Modo edição - pintar paredes e livres](../../issues/3) |
+| CT-006 | Células lentas | [#5 - RF05: Implementar Dijkstra para menor caminho](../../issues/5) |
+| CT-007 | Algoritmo Dijkstra | [#5 - RF05: Implementar Dijkstra para menor caminho](../../issues/5) |
+| CT-008 | Algoritmo A* | [#6 - RF06: Implementar A* com heurística Manhattan](../../issues/6) |
+| CT-009 | Caminho inexistente | [#10 - RF10: Mensagem sem caminho e validações](../../issues/10) |
+| CT-010 | Validação sem início/fim | [#10 - RF10: Mensagem sem caminho e validações](../../issues/10) |
+| CT-011 | Limpeza do caminho | [#11 - RF11: Limpar caminho e resetar início/fim](../../issues/11) |
+| CT-012 | Reset da seleção | [#11 - RF11: Limpar caminho e resetar início/fim](../../issues/11) |
 
 ---
 
