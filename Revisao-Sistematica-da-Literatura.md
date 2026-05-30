@@ -317,24 +317,34 @@ Além disso, a comparação entre os dois algoritmos ajudará a analisar fatores
 # 📚 Referências
 
 1. CHAN, Ka Heng; MUSTAPAHA, Aida; LEE, Siaw Chong. *Shortest Pathfinding in a Standard Rectangular Maze using A Search Algorithm*. International Journal of Integrated Engineering, 2024.
+https://publisher.uthm.edu.my/ojs/index.php/ijie/article/view/18232
 
 2. HUSAIN, Zainab et al. *Search and Rescue in a Maze-like Environment with Ant and Dijkstra Algorithms*. Drones, 2022.
+https://www.mdpi.com/2504-446X/6/10/273
 
 3. CUI, Bohan. *A Study of Heuristic-based Path Planning in Complex Maze Using the A Algorithm with Cost Optimization and Visualization*. HSET, 2024.
+https://drpress.org/ojs/index.php/HSET/article/view/29109
 
 4. CHONG, Lee Siaw; YUN, Jessie Heng Xue. *Benchmarking Shortest Path Solutions in Mazes: A vs IDA Algorithms*. Springer, 2025.
+https://link.springer.com/chapter/10.1007/978-981-96-7679-8_7
 
 5. KHERROUR, Aya et al. *A multi-algorithm pathfinding method*. Annals of Mathematics and Artificial Intelligence, 2025.
+https://link.springer.com/article/10.1007/s10472-024-09957-3
 
 6. SOUSTEK, Petr et al. *Explanation and Speedup Comparison of Advanced Path-planning Algorithms Presented on Two-dimensional Grid*. MENDEL, 2022.
+https://mendel-journal.org/index.php/mendel/article/view/209
 
 7. RACHMAWATI, Dian; GUSTIN, Lysander. *Analysis of Dijkstra’s Algorithm and A Algorithm in Shortest Path Problem*. Journal of Physics, 2020.
+https://iopscience.iop.org/article/10.1088/1742-6596/1566/1/012061
 
 8. AIT BEN MOUH, Lhoussaine et al. *A Hybrid Approach of Dijkstra’s Algorithm and A Search*. Springer, 2023.
+https://link.springer.com/chapter/10.1007/978-3-031-37872-0_9
 
 9. BRASIL, Pedro Medeiros de Assis et al. *Dijkstra and A Algorithms for Global Trajectory Planning in the TurtleBot 3 Mobile Robot*. Springer, 2021.
+https://link.springer.com/chapter/10.1007/978-3-030-71187-0_32
 
 10. ANWAR, Yusuf; THAMRIN, Husni. *Comparison of A algorithm with hierarchical pathfinding A algorithm in 3D maze runner game*. AIP Conference Proceedings, 2024.
+https://pubs.aip.org/aip/acp/article-lookup/doi/10.1063/5.0179630
 
 ---
 
