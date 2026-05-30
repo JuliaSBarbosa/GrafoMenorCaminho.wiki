@@ -6,7 +6,7 @@
 |---------|---------|
 | Projeto | Grafo Menor Caminho |
 | Tipo de Teste | Funcional / Interface |
-| Responsável | Equipe do Projeto |
+| Responsável | Amábile Silvério, Gustavo Marques, João Moimaz e Julia Barbosa|
 | Data do Teste | 30/05/2026 |
 | Versão do Sistema | v1.0 |
 | Ambiente | Navegador Web |
