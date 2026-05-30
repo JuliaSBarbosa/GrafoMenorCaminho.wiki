@@ -30,6 +30,9 @@
 | Resultado Obtido | Aplicação carregou corretamente |
 | Status | ✅ Aprovado |
 
+<img width="1312" height="842" alt="image" src="https://github.com/user-attachments/assets/5b2cb68c-8928-445c-90c4-c687ea915163" />
+
+
 ---
 
 ## CT-002 — Geração de Novo Labirinto
@@ -46,6 +49,9 @@
 | Resultado Obtido | Labirinto gerado corretamente |
 | Status | ✅ Aprovado |
 
+<img width="1305" height="890" alt="image" src="https://github.com/user-attachments/assets/062db9c2-0b3d-475b-8db5-37e3b044a1d3" />
+
+
 ---
 
 ## CT-003 — Seleção do Ponto Inicial
@@ -60,6 +66,9 @@
 | Resultado Esperado | Célula marcada como início |
 | Resultado Obtido | Ponto inicial marcado corretamente |
 | Status | ✅ Aprovado |
+
+<img width="1304" height="611" alt="image" src="https://github.com/user-attachments/assets/43e32d9e-efe4-4df4-8e79-a09f41338030" />
+
 
 ---
 
@@ -76,6 +85,9 @@
 | Resultado Obtido | Objetivo marcado corretamente |
 | Status | ✅ Aprovado |
 
+<img width="1331" height="731" alt="image" src="https://github.com/user-attachments/assets/59f3500b-21ae-4c0d-adba-fb917117cc01" />
+
+
 ---
 
 ## CT-005 — Criação de Obstáculos
@@ -90,6 +102,9 @@
 | Resultado Esperado | Células transformadas em obstáculos |
 | Resultado Obtido | Obstáculos criados corretamente |
 | Status | ✅ Aprovado |
+
+<img width="1323" height="668" alt="image" src="https://github.com/user-attachments/assets/10e27d5a-1877-4d5d-9f66-2735ff64df8f" />
+
 
 ---
 
@@ -106,6 +121,8 @@
 | Resultado Obtido | Células lentas criadas corretamente |
 | Status | ✅ Aprovado |
 
+<img width="1306" height="894" alt="image" src="https://github.com/user-attachments/assets/ee3b127e-7ff8-4422-a3b2-7d0405d16332" />
+
 ---
 
 ## CT-007 — Execução do Algoritmo Dijkstra
@@ -120,6 +137,9 @@
 | Resultado Esperado | Caminho encontrado e métricas exibidas |
 | Resultado Obtido | Caminho exibido corretamente |
 | Status | ✅ Aprovado |
+
+<img width="1297" height="904" alt="image" src="https://github.com/user-attachments/assets/13019ccb-d27e-4dc8-b1c5-50ced0e0c274" />
+
 
 ---
 
@@ -136,6 +156,8 @@
 | Resultado Obtido | Caminho exibido corretamente |
 | Status | ✅ Aprovado |
 
+<img width="1313" height="891" alt="image" src="https://github.com/user-attachments/assets/c00f135c-c529-4310-a840-2798ac263b65" />
+
 ---
 
 ## CT-009 — Cenário Sem Caminho Possível
@@ -150,6 +172,9 @@
 | Resultado Esperado | Mensagem informando ausência de caminho |
 | Resultado Obtido | Mensagem exibida corretamente |
 | Status | ✅ Aprovado |
+
+<img width="1031" height="852" alt="image" src="https://github.com/user-attachments/assets/705bcc3d-51fa-48d1-9686-60065d4e313f" />
+
 
 ---
 
@@ -166,6 +191,9 @@
 | Resultado Obtido | Mensagem exibida corretamente |
 | Status | ✅ Aprovado |
 
+<img width="928" height="873" alt="image" src="https://github.com/user-attachments/assets/1e8a9bff-d0de-4cfb-a781-1221f7a41779" />
+
+
 ---
 
 ## CT-011 — Limpeza do Caminho
@@ -181,6 +209,9 @@
 | Resultado Obtido | Caminho removido corretamente |
 | Status | ✅ Aprovado |
 
+<img width="1003" height="909" alt="image" src="https://github.com/user-attachments/assets/7f63c1ee-3ede-4f92-b801-0e282195830c" />
+
+
 ---
 
 ## CT-012 — Reset da Seleção
@@ -195,6 +226,9 @@
 | Resultado Esperado | Início, objetivo e caminho removidos |
 | Resultado Obtido | Reset realizado corretamente |
 | Status | ✅ Aprovado |
+
+<img width="898" height="909" alt="image" src="https://github.com/user-attachments/assets/4e985433-9588-4adb-90b2-1b35fdbcf6b3" />
+
 
 ---
 
