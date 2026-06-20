@@ -18,7 +18,7 @@ Investigar algoritmos de pathfinding e desenvolver uma implementação prática 
 - [Requisitos Funcionais do Sistema](./Requisitos-Funcionais)
 - [Testes Manuais](./Testes-Manuais)
 - [Testes Automatizados](./Testes-Automatizados)
-- [CI/CD](./CICD)
+- [CI/CD](./CI/CD)
 - [Docker](./Docker)
 ---
 
