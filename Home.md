@@ -19,6 +19,7 @@ Investigar algoritmos de pathfinding e desenvolver uma implementação prática 
 - [Testes Manuais](./Testes-Manuais)
 - [Testes Automatizados](./Testes-Automatizados)
 - [CI/CD](./CICD)
+- [Docker](./Docker)
 ---
 
 ## 🚧 Status
