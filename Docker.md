@@ -45,5 +45,11 @@ Grade | Dijkstra (ms) | A* (ms) | Expandidos Dijkstra | Expandidos A*
 |-- metrics.json
 |-- performance_graph.png
 `-- iterations_graph.png</code></pre><ul><li><code>metrics.csv</code>: contém todas as medições individuais.</li><li><code>metrics.json</code>: contém o resumo das médias.</li><li><code>performance_graph.png</code>: compara o tempo dos algoritmos.</li><li><code>iterations_graph.png</code>: compara a quantidade de nós expandidos.</li></ul><h2>Integração com CI/CD</h2><p>O GitHub Actions também valida os arquivos Python, executa os testes dos algoritmos e constrói a imagem Docker.</p><p>Se algum teste ou construção falhar, o processo é interrompido e o deploy no GitHub Pages não é realizado.</p><h2>Conclusão</h2><p>O Docker tornou o experimento reproduzível e independente das configurações da máquina.</p><p>Nos testes realizados, o <strong>A*</strong> apresentou melhor desempenho que o Dijkstra, principalmente nas grades maiores, pois utilizou a heurística para reduzir a área explorada.</p><!--EndFragment-->
+
+<img width="763" height="455" alt="image" src="https://github.com/user-attachments/assets/05c795d7-35e2-40ef-8ac7-b3309d074ac0" />
+
+<img width="767" height="456" alt="image" src="https://github.com/user-attachments/assets/cfbc268a-29a8-49f6-b244-94f8eec0c6fd" />
+
+
 </body>
 </html>
